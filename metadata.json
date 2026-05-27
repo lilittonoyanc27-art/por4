@@ -1,0 +1,6 @@
+{
+  "name": "Torneo de Español",
+  "description": "An interactive 2-player A1 Spanish learning game for Armenian-speaking children, with numbers matching (1-3000), word unscrambling, and themed vocabulary challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
